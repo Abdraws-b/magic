@@ -1,0 +1,237 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    text-decoration: none;
+}
+.mother{
+    min-height: 90vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.61),rgba(0, 0, 0, 0.74),rgba(0, 0, 0, 0.664)),
+    url(/images/office-7829030.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+}
+.nav{
+    max-height: 60px;
+    display: flex;
+    justify-content: space-around;
+    padding-top: 40px;
+}
+.mex h3{
+    font-size: x-large;
+    color: white;
+}
+
+.han{
+    color: white;
+    font-size: larger;
+}
+.links a{
+    padding: 0 10px ;
+    font-size: larger;
+    color: white;
+}
+.links a:hover{
+    color: cyan;
+}
+.but{
+    background-color: rgb(70, 224, 70);
+    border: none;
+    padding: 15px 30px;
+    border-radius: 5px;
+    color: white;
+}
+.conty{
+    margin-top: 1rem;
+    margin-left: 2rem;
+    margin-right: 3rem;
+}
+.conty p{
+    padding-top: 3rem;
+    color: white;
+    font-size: large;
+}
+.conty h1{
+    color: white;
+    font-size: 3rem;
+}
+.dyna{
+    color: orangered;
+}
+.dott{
+    background-color: orangered;
+}
+.butt2{
+    margin-left: 2rem;
+    margin-top: 2rem;
+    display: flex;
+    gap: 1rem;
+
+}
+
+.butt2 button{
+     background-color: rgb(70, 224, 70);
+     padding: 15px 30px;
+     border: none;
+     border-radius: 5px;
+     color: white;
+}
+
+.butt2 .more{ 
+    background-color: orangered;   
+} 
+
+@media (max-width:450px){
+    .conty h1{
+        font-size: clamp( 2rem,4vw,5rem);
+        margin-top: 5rem;
+    }
+
+    .conty p{
+        font-size: clamp( 17px,4vw,5rem);
+        
+    }
+    .mex h3{
+        margin-left: 50px;
+        color: orangered;
+    }
+    .container{
+        margin-top: 5px;
+    }
+
+    .butt2 {
+        flex-direction: column;
+        margin-right: 2rem;
+        padding-bottom:5rem;
+
+    }
+    .mother{
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+        min-height: 110vh;
+    }
+    .but{
+         padding: 4px 10px;
+         margin-left: 50px;
+    }
+    .links{ 
+        padding: 0 10px;
+        
+        
+    }
+    .links a{
+        display:block;
+        margin-left: 50px;
+        font-size:medium;
+        padding: 2px 0;
+        
+    }
+    .nav{
+    max-height:145px ;
+    display: block;
+    font-size: small;
+    justify-content: space-around;
+    padding-top: 40px;
+}
+}
+
+@media (max-width:340px){
+    .conty h1{
+        font-size: clamp( 2rem,4vw,5rem);
+        margin-top: 5rem;
+    }
+
+    .conty p{
+        font-size: clamp( 1rem,4vw,5rem);
+    }
+    .mex h3{
+        margin-left: 50px;
+        color: orangered;
+    }
+    .container{
+        margin-top: 5px;
+    }
+
+    .butt2 {
+        flex-direction: column;
+        margin-right: 2rem;
+        margin-bottom: 5rem;
+
+    }
+    .mother{
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+        min-height: 110vh;
+    }
+    .but{
+         padding: 4px 10px;
+         margin-left: 50px;
+    }
+    .links{ 
+        padding: 0 10px;
+        
+        
+    }
+    .links a{
+        display:block;
+        margin-left: 50px;
+        font-size: small;
+         padding: 2px 0;
+        
+    }
+    .nav{
+    max-height:145px ;
+    display: block;
+    font-size: small;
+    justify-content: space-around;
+    padding-top: 40px;
+}
+     
+
+    
+}
+
+/* @media (max-width:340px){
+    .conty h1{
+        font-size: clamp( 2rem,4vw,5rem);
+    }
+
+    .conty p{
+        font-size: clamp( 1rem,4vw,5rem);
+    }
+    .butt2 {
+        flex-direction: column;
+        margin-right: 2rem;
+
+    }
+    .mother{
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+        min-height: 100vh;
+    }
+    .but{
+         margin-right: 15px;
+         padding: 4px 10px;
+    }
+    .links{ 
+        padding: 0 10px;
+        
+    }
+    .links a{
+        display: none;
+    }
+    .nav{
+    /* max-height: 90px; */
+    /* display:column;
+    justify-content: space-around;
+    padding-top: 40px;
+    }
+      */
+
+    
+/* } 
